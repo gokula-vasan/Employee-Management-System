@@ -1,0 +1,9 @@
+/* small custom styles */
+.app-container { max-width: 1100px; margin: 24px auto; padding: 0 16px; min-height: calc(100vh - 100px); }
+.page-card { background: rgba(195, 199, 199, 0.978); border-radius: 8px; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,0.05); }
+.center-card { background: rgb(255, 175, 175); border-radius: 8px; padding: 18px; box-shadow: 0 6px 18px rgba(0,0,0,0.05); max-width: 480px; margin: 36px auto; }
+.employee-card { border-radius: 8px; border: 1px solid #e9ecef; padding: 12px; background: linear-gradient(135deg,#fff 0%, #f8fafc 100%); }
+.summary-card { border-radius: 8px; padding: 14px; color: rgba(255, 233, 233, 0.997); background: linear-gradient(90deg,#728ec9, #8683b1); }
+.navbar-brand { font-weight: 700; cursor: pointer; color:rgba(0, 255, 255, 0.508)}
+.top-image { border-radius: 8px; object-fit: cover; }
+.simple-table th, .simple-table td { vertical-align: middle; }
